@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/mugoobjectrelations",
+    "description": "The Mugo Object Relations extension enables you to add cross reference metadata to your eZ Publish object relations.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/mugoobjectrelations",
+    "authors": [
+        {
+            "name": "mugoweb",
+            "homepage": "https://github.com/mugoweb",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/mugoobjectrelations/issues",
+        "source": "https://github.com/se7enxweb/mugoobjectrelations"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "mugoobjectrelations",
+        "exponential-extension-name": "mugoobjectrelations",
+        "ezpublish-legacy-extension-name": "mugoobjectrelations"
+    }
+}
